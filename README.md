@@ -9,4 +9,4 @@ Mullion gives Windows 11 your own look: the taskbar, Start menu, search, quick s
 
 Windows may warn you that it does not know this program, because Mullion is not signed yet.
 
-If you have Mullion already, you don't need this page: open Mullion, go to About and choose "Check for updates".
+If you have Mullion already, you don't need this page: open Mullion, go to About and choose "Check now".
